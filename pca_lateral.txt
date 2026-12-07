@@ -1,0 +1,200 @@
+=========== VIEW: lateral ===========
+N specimens: 29  landmarks: 19 
+
+--- PCA: variance explained ---
+
+Ordination type: Principal Component Analysis 
+Centering by OLS mean
+Orthogonal projection of OLS residuals
+Number of observations: 29 
+Number of vectors 28 
+
+Importance of Components:
+                             Comp1      Comp2        Comp3       Comp4        Comp5        Comp6        Comp7        Comp8       Comp9
+Eigenvalues            0.001988102 0.00107507 0.0004443165 0.000350875 0.0002932637 0.0002603977 0.0002444969 0.0002008515 0.000147565
+Proportion of Variance 0.355613440 0.19229870 0.0794752615 0.062761309 0.0524563295 0.0465775619 0.0437333720 0.0359264801 0.026395071
+Cumulative Proportion  0.355613440 0.54791214 0.6273874031 0.690148713 0.7426050421 0.7891826040 0.8329159760 0.8688424561 0.895237527
+                             Comp10       Comp11       Comp12       Comp13       Comp14       Comp15       Comp16       Comp17
+Eigenvalues            0.0001085883 9.633212e-05 7.568604e-05 7.023708e-05 0.0000563337 4.771839e-05 0.0000258574 2.074125e-05
+Proportion of Variance 0.0194232769 1.723101e-02 1.353802e-02 1.256337e-02 0.0100764569 8.535428e-03 0.0046251345 3.710005e-03
+Cumulative Proportion  0.9146608038 9.318918e-01 9.454298e-01 9.579932e-01 0.9680696568 9.766051e-01 0.9812302194 9.849402e-01
+                             Comp18       Comp19       Comp20       Comp21       Comp22       Comp23       Comp24       Comp25
+Eigenvalues            1.756923e-05 1.606217e-05 1.337162e-05 9.121626e-06 8.802648e-06 6.102716e-06 4.227304e-06 3.657526e-06
+Proportion of Variance 3.142623e-03 2.873054e-03 2.391793e-03 1.631593e-03 1.574537e-03 1.091598e-03 7.561414e-04 6.542248e-04
+Cumulative Proportion  9.880828e-01 9.909559e-01 9.933477e-01 9.949793e-01 9.965538e-01 9.976454e-01 9.984016e-01 9.990558e-01
+                             Comp26       Comp27       Comp28
+Eigenvalues            3.311301e-06 1.584288e-06 3.831455e-07
+Proportion of Variance 5.922952e-04 2.833829e-04 6.853356e-05
+Cumulative Proportion  9.996481e-01 9.999315e-01 1.000000e+00
+$PC.summary
+                             Comp1      Comp2        Comp3       Comp4        Comp5        Comp6        Comp7        Comp8       Comp9
+Eigenvalues            0.001988102 0.00107507 0.0004443165 0.000350875 0.0002932637 0.0002603977 0.0002444969 0.0002008515 0.000147565
+Proportion of Variance 0.355613440 0.19229870 0.0794752615 0.062761309 0.0524563295 0.0465775619 0.0437333720 0.0359264801 0.026395071
+Cumulative Proportion  0.355613440 0.54791214 0.6273874031 0.690148713 0.7426050421 0.7891826040 0.8329159760 0.8688424561 0.895237527
+                             Comp10       Comp11       Comp12       Comp13       Comp14       Comp15       Comp16       Comp17
+Eigenvalues            0.0001085883 9.633212e-05 7.568604e-05 7.023708e-05 0.0000563337 4.771839e-05 0.0000258574 2.074125e-05
+Proportion of Variance 0.0194232769 1.723101e-02 1.353802e-02 1.256337e-02 0.0100764569 8.535428e-03 0.0046251345 3.710005e-03
+Cumulative Proportion  0.9146608038 9.318918e-01 9.454298e-01 9.579932e-01 0.9680696568 9.766051e-01 0.9812302194 9.849402e-01
+                             Comp18       Comp19       Comp20       Comp21       Comp22       Comp23       Comp24       Comp25
+Eigenvalues            1.756923e-05 1.606217e-05 1.337162e-05 9.121626e-06 8.802648e-06 6.102716e-06 4.227304e-06 3.657526e-06
+Proportion of Variance 3.142623e-03 2.873054e-03 2.391793e-03 1.631593e-03 1.574537e-03 1.091598e-03 7.561414e-04 6.542248e-04
+Cumulative Proportion  9.880828e-01 9.909559e-01 9.933477e-01 9.949793e-01 9.965538e-01 9.976454e-01 9.984016e-01 9.990558e-01
+                             Comp26       Comp27       Comp28
+Eigenvalues            3.311301e-06 1.584288e-06 3.831455e-07
+Proportion of Variance 5.922952e-04 2.833829e-04 6.853356e-05
+Cumulative Proportion  9.996481e-01 9.999315e-01 1.000000e+00
+
+$Ancestor.summary
+NULL
+
+
+--- Landmark contribution to PC1 and PC2 (largest first; landmark numbers as in Table 1) ---
+
+PC 1 
+  LM9  LM14  LM10  LM15   LM1  LM18   LM8  LM17  LM12   LM3   LM2  LM13  LM19   LM7   LM4  LM16  LM11   LM6   LM5 
+0.545 0.433 0.378 0.306 0.256 0.199 0.189 0.155 0.153 0.144 0.129 0.123 0.109 0.095 0.075 0.073 0.067 0.036 0.032 
+
+PC 2 
+  LM9  LM10  LM14   LM1  LM15   LM6  LM18  LM12   LM2   LM8  LM16  LM13   LM3  LM11  LM17  LM19   LM5   LM7   LM4 
+0.486 0.471 0.414 0.273 0.224 0.222 0.211 0.162 0.161 0.154 0.135 0.125 0.119 0.095 0.082 0.062 0.058 0.056 0.054 
+
+--- Landmark displacement between regional mean shapes ---
+
+ Altai vs Saur-Tarbagatay 
+   LM9   LM10    LM1   LM14   LM15   LM12   LM18    LM8   LM11   LM16   LM19   LM17   LM13    LM3    LM2    LM5    LM6    LM4    LM7 
+0.0365 0.0297 0.0235 0.0192 0.0179 0.0164 0.0155 0.0134 0.0118 0.0116 0.0106 0.0092 0.0078 0.0073 0.0064 0.0035 0.0032 0.0021 0.0020 
+
+ Northern_Tien-Shan vs Zhongaria 
+   LM9   LM14   LM15    LM7   LM10   LM16   LM13   LM17    LM1    LM8   LM18   LM11    LM2   LM19   LM12    LM4    LM3    LM5    LM6 
+0.0212 0.0138 0.0135 0.0130 0.0129 0.0124 0.0110 0.0099 0.0091 0.0088 0.0065 0.0060 0.0052 0.0048 0.0040 0.0033 0.0033 0.0029 0.0018 
+.766051e-01 0.9812302194 9.849402e-01
+                             Comp18       Comp19       Comp20       Comp21       Comp22       Comp23       Comp24       Comp25
+Eigenvalues            1.756923e-05 1.606217e-05 1.337162e-05 9.121626e-06 8.802648e-06 6.102716e-06 4.227304e-06 3.657526e-06
+Proportion of Variance 3.142623e-03 2.873054e-03 2.391793e-03 1.631593e-03 1.574537e-03 1.091598e-03 7.561414e-04 6.542248e-04
+Cumulative Proportion  9.880828e-01 9.909559e-01 9.933477e-01 9.949793e-01 9.965538e-01 9.976454e-01 9.984016e-01 9.990558e-01
+                             Comp26       Comp27       Comp28
+Eigenvalues            3.311301e-06 1.584288e-06 3.831455e-07
+Proportion of Variance 5.922952e-04 2.833829e-04 6.853356e-05
+Cumulative Proportion  9.996481e-01 9.999315e-01 1.000000e+00
+$PC.summary
+                             Comp1      Comp2        Comp3       Comp4        Comp5        Comp6        Comp7        Comp8       Comp9
+Eigenvalues            0.001988102 0.00107507 0.0004443165 0.000350875 0.0002932637 0.0002603977 0.0002444969 0.0002008515 0.000147565
+Proportion of Variance 0.355613440 0.19229870 0.0794752615 0.062761309 0.0524563295 0.0465775619 0.0437333720 0.0359264801 0.026395071
+Cumulative Proportion  0.355613440 0.54791214 0.6273874031 0.690148713 0.7426050421 0.7891826040 0.8329159760 0.8688424561 0.895237527
+                             Comp10       Comp11       Comp12       Comp13       Comp14       Comp15       Comp16       Comp17
+Eigenvalues            0.0001085883 9.633212e-05 7.568604e-05 7.023708e-05 0.0000563337 4.771839e-05 0.0000258574 2.074125e-05
+Proportion of Variance 0.0194232769 1.723101e-02 1.353802e-02 1.256337e-02 0.0100764569 8.535428e-03 0.0046251345 3.710005e-03
+Cumulative Proportion  0.9146608038 9.318918e-01 9.454298e-01 9.579932e-01 0.9680696568 9.766051e-01 0.9812302194 9.849402e-01
+                             Comp18       Comp19       Comp20       Comp21       Comp22       Comp23       Comp24       Comp25
+Eigenvalues            1.756923e-05 1.606217e-05 1.337162e-05 9.121626e-06 8.802648e-06 6.102716e-06 4.227304e-06 3.657526e-06
+Proportion of Variance 3.142623e-03 2.873054e-03 2.391793e-03 1.631593e-03 1.574537e-03 1.091598e-03 7.561414e-04 6.542248e-04
+Cumulative Proportion  9.880828e-01 9.909559e-01 9.933477e-01 9.949793e-01 9.965538e-01 9.976454e-01 9.984016e-01 9.990558e-01
+                             Comp26       Comp27       Comp28
+Eigenvalues            3.311301e-06 1.584288e-06 3.831455e-07
+Proportion of Variance 5.922952e-04 2.833829e-04 6.853356e-05
+Cumulative Proportion  9.996481e-01 9.999315e-01 1.000000e+00
+
+$Ancestor.summary
+NULL
+
+
+--- Landmark contribution to PC1 and PC2 (largest first; landmark numbers as in Table 1) ---
+
+PC 1 
+  LM9  LM14  LM10  LM15   LM1  LM18   LM8  LM17  LM12   LM3   LM2  LM13  LM19   LM7   LM4  LM16  LM11   LM6   LM5 
+0.545 0.433 0.378 0.306 0.256 0.199 0.189 0.155 0.153 0.144 0.129 0.123 0.109 0.095 0.075 0.073 0.067 0.036 0.032 
+
+PC 2 
+  LM9  LM10  LM14   LM1  LM15   LM6  LM18  LM12   LM2   LM8  LM16  LM13   LM3  LM11  LM17  LM19   LM5   LM7   LM4 
+0.486 0.471 0.414 0.273 0.224 0.222 0.211 0.162 0.161 0.154 0.135 0.125 0.119 0.095 0.082 0.062 0.058 0.056 0.054 
+
+--- Landmark displacement between regional mean shapes ---
+
+ Altai vs Saur-Tarbagatay 
+   LM9   LM10    LM1   LM14   LM15   LM12   LM18    LM8   LM11   LM16   LM19   LM17   LM13    LM3    LM2    LM5    LM6    LM4    LM7 
+0.0365 0.0297 0.0235 0.0192 0.0179 0.0164 0.0155 0.0134 0.0118 0.0116 0.0106 0.0092 0.0078 0.0073 0.0064 0.0035 0.0032 0.0021 0.0020 
+
+ Northern_Tien-Shan vs Zhongaria 
+   LM9   LM14   LM15    LM7   LM10   LM16   LM13   LM17    LM1    LM8   LM18   LM11    LM2   LM19   LM12    LM4    LM3    LM5    LM6 
+0.0212 0.0138 0.0135 0.0130 0.0129 0.0124 0.0110 0.0099 0.0091 0.0088 0.0065 0.0060 0.0052 0.0048 0.0040 0.0033 0.0033 0.0029 0.0018 
+=========== VIEW: ventral ===========
+N specimens: 30  landmarks: 22 
+
+--- PCA: variance explained ---
+
+Ordination type: Principal Component Analysis 
+Centering by OLS mean
+Orthogonal projection of OLS residuals
+Number of observations: 30 
+Number of vectors 29 
+
+Importance of Components:
+                              Comp1        Comp2        Comp3       Comp4        Comp5        Comp6        Comp7        Comp8
+Eigenvalues            0.0004146515 0.0002330843 0.0002112943 0.000186795 0.0001178579 9.190031e-05 8.637947e-05 6.834149e-05
+Proportion of Variance 0.2405183750 0.1352004076 0.1225611697 0.108350349 0.0683634232 5.330672e-02 5.010437e-02 3.964145e-02
+Cumulative Proportion  0.2405183750 0.3757187826 0.4982799523 0.606630301 0.6749937245 7.283004e-01 7.784048e-01 8.180463e-01
+                              Comp9       Comp10      Comp11       Comp12       Comp13       Comp14       Comp15       Comp16
+Eigenvalues            6.242039e-05 4.451058e-05 0.000038846 2.871799e-05 2.274086e-05 2.028059e-05 1.887198e-05 1.740872e-05
+Proportion of Variance 3.620692e-02 2.581834e-02 0.022532601 1.665785e-02 1.319083e-02 1.176375e-02 1.094668e-02 1.009792e-02
+Cumulative Proportion  8.542532e-01 8.800715e-01 0.902604114 9.192620e-01 9.324528e-01 9.442165e-01 9.551632e-01 9.652611e-01
+                             Comp17       Comp18       Comp19       Comp20       Comp21       Comp22       Comp23       Comp24
+Eigenvalues            1.144667e-05 8.872755e-06 8.433894e-06 5.712148e-06 5.255010e-06 4.849580e-06 3.895506e-06 3.389189e-06
+Proportion of Variance 6.639632e-03 5.146637e-03 4.892075e-03 3.313328e-03 3.048166e-03 2.812996e-03 2.259586e-03 1.965897e-03
+Cumulative Proportion  9.719008e-01 9.770474e-01 9.819395e-01 9.852528e-01 9.883010e-01 9.911140e-01 9.933736e-01 9.953395e-01
+                             Comp25       Comp26       Comp27       Comp28       Comp29
+Eigenvalues            2.423961e-06 1.929835e-06 1.815665e-06 1.236189e-06 6.290765e-07
+Proportion of Variance 1.406018e-03 1.119400e-03 1.053176e-03 7.170509e-04 3.648955e-04
+Cumulative Proportion  9.967455e-01 9.978649e-01 9.989181e-01 9.996351e-01 1.000000e+00
+$PC.summary
+                              Comp1        Comp2        Comp3       Comp4        Comp5        Comp6        Comp7        Comp8
+Eigenvalues            0.0004146515 0.0002330843 0.0002112943 0.000186795 0.0001178579 9.190031e-05 8.637947e-05 6.834149e-05
+Proportion of Variance 0.2405183750 0.1352004076 0.1225611697 0.108350349 0.0683634232 5.330672e-02 5.010437e-02 3.964145e-02
+Cumulative Proportion  0.2405183750 0.3757187826 0.4982799523 0.606630301 0.6749937245 7.283004e-01 7.784048e-01 8.180463e-01
+                              Comp9       Comp10      Comp11       Comp12       Comp13       Comp14       Comp15       Comp16
+Eigenvalues            6.242039e-05 4.451058e-05 0.000038846 2.871799e-05 2.274086e-05 2.028059e-05 1.887198e-05 1.740872e-05
+Proportion of Variance 3.620692e-02 2.581834e-02 0.022532601 1.665785e-02 1.319083e-02 1.176375e-02 1.094668e-02 1.009792e-02
+Cumulative Proportion  8.542532e-01 8.800715e-01 0.902604114 9.192620e-01 9.324528e-01 9.442165e-01 9.551632e-01 9.652611e-01
+                             Comp17       Comp18       Comp19       Comp20       Comp21       Comp22       Comp23       Comp24
+Eigenvalues            1.144667e-05 8.872755e-06 8.433894e-06 5.712148e-06 5.255010e-06 4.849580e-06 3.895506e-06 3.389189e-06
+Proportion of Variance 6.639632e-03 5.146637e-03 4.892075e-03 3.313328e-03 3.048166e-03 2.812996e-03 2.259586e-03 1.965897e-03
+Cumulative Proportion  9.719008e-01 9.770474e-01 9.819395e-01 9.852528e-01 9.883010e-01 9.911140e-01 9.933736e-01 9.953395e-01
+                             Comp25       Comp26       Comp27       Comp28       Comp29
+Eigenvalues            2.423961e-06 1.929835e-06 1.815665e-06 1.236189e-06 6.290765e-07
+Proportion of Variance 1.406018e-03 1.119400e-03 1.053176e-03 7.170509e-04 3.648955e-04
+Cumulative Proportion  9.967455e-01 9.978649e-01 9.989181e-01 9.996351e-01 1.000000e+00
+
+$Ancestor.summary
+NULL
+
+
+--- Landmark contribution to PC1 and PC2 (largest first; landmark numbers as in Table 1) ---
+
+PC 1 
+  LM7   LM9  LM10  LM18  LM15  LM11  LM20  LM12  LM13  LM17  LM19  LM16  LM21   LM3  LM14   LM5   LM6   LM1  LM22   LM2   LM8   LM4 
+0.483 0.450 0.404 0.379 0.258 0.200 0.195 0.164 0.130 0.109 0.108 0.106 0.105 0.086 0.059 0.057 0.050 0.049 0.045 0.028 0.020 0.005 
+
+PC 2 
+ LM18  LM15  LM17   LM7  LM14  LM21  LM20   LM6  LM12  LM19  LM13   LM9   LM5   LM4   LM2  LM22   LM8  LM10   LM1  LM16   LM3  LM11 
+0.769 0.293 0.243 0.232 0.196 0.177 0.152 0.138 0.125 0.123 0.120 0.102 0.099 0.095 0.076 0.066 0.064 0.054 0.051 0.043 0.026 0.024 
+
+--- Landmark displacement between regional mean shapes ---
+
+ Altai vs Saur-Tarbagatay 
+   LM9   LM15   LM10   LM18   LM17   LM11   LM14    LM2   LM12   LM19   LM13    LM8    LM6    LM1    LM5   LM20    LM4    LM7   LM16 
+0.0124 0.0122 0.0079 0.0076 0.0064 0.0055 0.0043 0.0041 0.0039 0.0039 0.0037 0.0029 0.0025 0.0022 0.0022 0.0022 0.0019 0.0017 0.0012 
+  LM22   LM21    LM3 
+0.0009 0.0009 0.0007 
+
+ Northern_Tien-Shan vs Zhongaria 
+   LM7   LM20    LM3   LM21    LM8   LM12    LM2    LM1   LM19   LM11   LM18   LM13   LM15   LM16   LM17    LM5   LM10   LM14   LM22 
+0.0086 0.0076 0.0072 0.0055 0.0055 0.0052 0.0050 0.0047 0.0046 0.0045 0.0044 0.0039 0.0027 0.0025 0.0022 0.0021 0.0019 0.0018 0.0015 
+   LM4    LM6    LM9 
+0.0014 0.0010 0.0009 
+Done. Send the pca_*.txt files and the png files.
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+

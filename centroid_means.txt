@@ -1,0 +1,66 @@
+
+=========== VIEW: dorsal  N = 31 ===========
+
+--- centroid size by Sex ---
+        n  mean   sd   min   max
+female  8 34.93 2.71 30.81 38.73
+male   23 39.01 4.60 30.52 47.88
+
+--- centroid size by Region ---
+                    n  mean   sd   min   max
+Altai               7 40.14 4.76 33.59 47.88
+Kamchatka           2 43.17 3.34 40.81 45.54
+Northern_Tien-Shan  6 37.06 4.54 30.81 44.76
+Saur-Tarbagatay     4 33.79 2.89 30.52 37.32
+Siberia             1 45.97   NA 45.97 45.97
+Zhongaria          11 36.89 3.18 32.94 40.95
+
+--- centroid size by Subspecies ---
+             n  mean   sd   min   max
+beringianus  2 43.17 3.34 40.81 45.54
+collaris    12 38.51 5.43 30.52 47.88
+isabellinus 17 36.95 3.57 30.81 44.76
+
+=========== VIEW: lateral  N = 29 ===========
+
+--- centroid size by Sex ---
+        n  mean   sd   min   max
+female  8 44.19 3.12 39.74 50.48
+male   21 50.13 4.96 42.94 58.47
+
+--- centroid size by Region ---
+                    n  mean   sd   min   max
+Altai               5 52.25 5.61 42.94 58.07
+Kamchatka           2 56.32 3.03 54.18 58.47
+Northern_Tien-Shan  6 45.77 4.48 39.74 53.41
+Saur-Tarbagatay     4 46.67 2.65 43.16 49.60
+Siberia             1 57.31   NA 57.31 57.31
+Zhongaria          11 46.71 3.80 42.12 53.12
+
+--- centroid size by Subspecies ---
+             n  mean   sd   min   max
+beringianus  2 56.32 3.03 54.18 58.47
+collaris    10 50.52 5.45 42.94 58.07
+isabellinus 17 46.38 3.94 39.74 53.41
+
+=========== VIEW: ventral  N = 30 ===========
+
+--- centroid size by Sex ---
+        n  mean   sd   min   max
+female  8 50.51 3.81 44.72 55.92
+male   22 56.18 6.66 45.11 66.82
+
+--- centroid size by Region ---
+                    n  mean   sd   min   max
+Altai               6 55.99 6.97 47.40 65.80
+Kamchatka           2 64.65 1.81 63.37 65.93
+Northern_Tien-Shan  6 53.63 6.98 44.72 65.25
+Saur-Tarbagatay     4 51.70 5.22 45.11 57.51
+Siberia             1 66.82   NA 66.82 66.82
+Zhongaria          11 52.67 4.54 47.15 59.18
+
+--- centroid size by Subspecies ---
+             n  mean   sd   min   max
+beringianus  2 64.65 1.81 63.37 65.93
+collaris    11 55.41 7.15 45.11 66.82
+isabellinus 17 53.01 5.32 44.72 65.25

@@ -1,0 +1,1001 @@
+=========== VIEW: dorsal ===========
+N specimens: 31 
+
+beringianus    collaris isabellinus 
+          2          12          17 
+
+female   male 
+     8     23 
+
+             Altai          Kamchatka Northern_Tien-Shan    Saur-Tarbagatay            Siberia          Zhongaria 
+                 7                  2                  6                  4                  1                 11 
+
+--- Outlier check (Tukey upper fence on distance from mean shape) ---
+Upper fence: 0.08597371 
+Flagged: A_17 A_20 
+
+--- ANOVA on log centroid size ---
+
+ subspecies 
+            Df Sum Sq Mean Sq F value Pr(>F)
+gdf[[f]]     2 0.0479 0.02396   1.811  0.182
+Residuals   28 0.3704 0.01323               
+
+ sex 
+            Df Sum Sq Mean Sq F value Pr(>F)  
+gdf[[f]]     1 0.0669 0.06690    5.52 0.0258 *
+Residuals   29 0.3514 0.01212                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ region 
+            Df Sum Sq Mean Sq F value Pr(>F)  
+gdf[[f]]     5 0.1585 0.03170   3.049 0.0277 *
+Residuals   25 0.2599 0.01039                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+age classes in this sample:
+
+adult 
+   31 
+Only one age class present: age ANOVA skipped.
+
+--- Shape ~ subspecies + sex + region (Type I, no size) ---
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Analysis of Variance, using Residual Randomization
+Permutation procedure: Randomization of null model residuals 
+Number of permutations: 1001 
+Estimation method: Ordinary Least Squares 
+Sums of Squares and Cross-products: Type I 
+Effect sizes (Z) based on F distributions
+
+           Df       SS        MS     Rsq      F       Z   Pr(>F)    
+subspecies  2 0.009181 0.0045904 0.08083 1.4248 1.11003 0.137862    
+sex         1 0.003385 0.0033846 0.02980 1.0506 0.37818 0.351648    
+region      3 0.023699 0.0078998 0.20865 2.4521 2.81871 0.000999 ***
+Residuals  24 0.077320 0.0032217 0.68073                            
+Total      30 0.113585                                              
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Call: procD.lm(f1 = shape ~ subspecies + sex + region, iter = n_perm,      SS.type = "I", data = gdf, print.progress = FALSE)
+
+--- Shape ~ logCS + subspecies + sex + region (size first) ---
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 10
+Final X columns (rank): 8
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Analysis of Variance, using Residual Randomization
+Permutation procedure: Randomization of null model residuals 
+Number of permutations: 1001 
+Estimation method: Ordinary Least Squares 
+Sums of Squares and Cross-products: Type I 
+Effect sizes (Z) based on F distributions
+
+           Df       SS        MS     Rsq      F       Z  Pr(>F)  
+logCS       1 0.007804 0.0078037 0.06870 2.4398 1.77612 0.03397 *
+subspecies  2 0.008029 0.0040146 0.07069 1.2552 0.78230 0.22677  
+sex         1 0.003862 0.0038624 0.03400 1.2076 0.58316 0.29570  
+region      3 0.020325 0.0067751 0.17894 2.1183 2.16367 0.01898 *
+Residuals  23 0.073564 0.0031984 0.64766                         
+Total      30 0.113585                                           
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Call: procD.lm(f1 = shape ~ logCS + subspecies + sex + region, iter = n_perm,      SS.type = "I", data = gdf, print.progress = FALSE)
+
+--- Sex pairwise (model 1) ---
+
+Pairwise comparisons
+
+Groups: female male 
+
+RRPP: 1001 permutations
+
+LS means:
+Vectors hidden (use show.vectors = TRUE to view)
+
+Pairwise distances between means, plus statistics
+                   d  UCL (95%)         Z    Pr > d
+female:male 0.025132 0.04469069 -1.579734 0.9470529
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 8
+Final X columns (rank): 6
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+--- Model without Siberia (N = 30 ) ---
+
+Analysis of Variance, using Residual Randomization
+Permutation procedure: Randomization of null model residuals 
+Number of permutations: 1001 
+Estimation method: Ordinary Least Squares 
+Sums of Squares and Cross-products: Type I 
+Effect sizes (Z) based on F distributions
+
+           Df       SS        MS     Rsq      F       Z   Pr(>F)   
+subspecies  2 0.009703 0.0048515 0.08889 1.5059 1.13320 0.130869   
+sex         1 0.003385 0.0033846 0.03101 1.0506 0.40976 0.337662   
+region      2 0.018748 0.0093739 0.17175 2.9096 2.68162 0.002997 **
+Residuals  24 0.077320 0.0032217 0.70835                           
+Total      29 0.109156                                             
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Call: procD.lm(f1 = shape ~ subspecies + sex + region, iter = n_perm,      SS.type = "I", data = gsub, print.progress = FALSE)
+
+--- Pairwise regions (Procrustes distance; last two columns: raw and Bonferroni p) ---
+                                            d  UCL (95%)           Z     Pr > d Bonferroni_p
+Altai:Kamchatka                    0.07591828 0.11108287 -0.09082316 0.53046953    1.0000000
+Altai:Northern_Tien-Shan           0.05176922 0.05395484  1.42206887 0.07692308    0.7692308
+Altai:Saur-Tarbagatay              0.05820447 0.05234645  2.08539714 0.01598402    0.1598402
+Altai:Zhongaria                    0.03604826 0.04999047  0.20675820 0.40459540    1.0000000
+Kamchatka:Northern_Tien-Shan       0.03531897 0.10407850 -2.19133026 0.99500500    1.0000000
+Kamchatka:Saur-Tarbagatay          0.06462851 0.11303379 -0.77024064 0.77022977    1.0000000
+Kamchatka:Zhongaria                0.06755673 0.09636612  0.08862693 0.47652348    1.0000000
+Northern_Tien-Shan:Saur-Tarbagatay 0.05544233 0.05985375  1.31268210 0.10189810    1.0000000
+Northern_Tien-Shan:Zhongaria       0.04675355 0.04344720  1.92250228 0.02597403    0.2597403
+Saur-Tarbagatay:Zhongaria          0.03350140 0.05539577 -0.50062460 0.68931069    1.0000000
+
+--- Morphological disparity by region ---
+
+Call:
+morphol.disparity(f1 = ms, groups = gsub$region, iter = n_perm_disp,      print.progress = FALSE) 
+
+
+
+Randomized Residual Permutation Procedure Used
+1000 Permutations
+
+Procrustes variances for defined groups
+             Altai          Kamchatka Northern_Tien-Shan    Saur-Tarbagatay          Zhongaria 
+       0.003251488        0.001204179        0.002066756        0.001831291        0.002947784 
+
+
+Pairwise absolute differences between variances
+                          Altai    Kamchatka Northern_Tien-Shan Saur-Tarbagatay    Zhongaria
+Altai              0.0000000000 0.0020473090       0.0011847316    0.0014201970 0.0003037039
+Kamchatka          0.0020473090 0.0000000000       0.0008625775    0.0006271120 0.0017436051
+Northern_Tien-Shan 0.0011847316 0.0008625775       0.0000000000    0.0002354655 0.0008810276
+Saur-Tarbagatay    0.0014201970 0.0006271120       0.0002354655    0.0000000000 0.0011164931
+Zhongaria          0.0003037039 0.0017436051       0.0008810276    0.0011164931 0.0000000000
+
+
+P-Values
+                   Altai Kamchatka Northern_Tien-Shan Saur-Tarbagatay Zhongaria
+Altai              1.000     0.122              0.212           0.181     0.716
+Kamchatka          0.122     1.000              0.505           0.646     0.158
+Northern_Tien-Shan 0.212     0.505              1.000           0.829     0.327
+Saur-Tarbagatay    0.181     0.646              0.829           1.000     0.253
+Zhongaria          0.716     0.158              0.327           0.253     1.000
+
+
+
+Call:
+morphol.disparity(f1 = ms, groups = gsub$region, iter = n_perm_disp,      print.progress = FALSE) 
+
+
+
+Randomized Residual Permutation Procedure Used
+1000 Permutations
+
+Procrustes variances for defined groups
+             Altai          Kamchatka Northern_Tien-Shan    Saur-Tarbagatay          Zhongaria 
+       0.003251488        0.001204179        0.002066756        0.001831291        0.002947784 
+
+
+Pairwise absolute differences between variances
+                          Altai    Kamchatka Northern_Tien-Shan Saur-Tarbagatay    Zhongaria
+Altai              0.0000000000 0.0020473090       0.0011847316    0.0014201970 0.0003037039
+Kamchatka          0.0020473090 0.0000000000       0.0008625775    0.0006271120 0.0017436051
+Northern_Tien-Shan 0.0011847316 0.0008625775       0.0000000000    0.0002354655 0.0008810276
+Saur-Tarbagatay    0.0014201970 0.0006271120       0.0002354655    0.0000000000 0.0011164931
+Zhongaria          0.0003037039 0.0017436051       0.0008810276    0.0011164931 0.0000000000
+
+
+P-Values
+                   Altai Kamchatka Northern_Tien-Shan Saur-Tarbagatay Zhongaria
+Altai              1.000     0.122              0.212           0.181     0.716
+Kamchatka          0.122     1.000              0.505           0.646     0.158
+Northern_Tien-Shan 0.212     0.505              1.000           0.829     0.327
+Saur-Tarbagatay    0.181     0.646              0.829           1.000     0.253
+Zhongaria          0.716     0.158              0.327           0.253     1.000
+
+
+tions
+
+Procrustes variances for defined groups
+             Altai          Kamchatka Northern_Tien-Shan    Saur-Tarbagatay          Zhongaria 
+       0.003251488        0.001204179        0.002066756        0.001831291        0.002947784 
+
+
+Pairwise absolute differences between variances
+                          Altai    Kamchatka Northern_Tien-Shan Saur-Tarbagatay    Zhongaria
+Altai              0.0000000000 0.0020473090       0.0011847316    0.0014201970 0.0003037039
+Kamchatka          0.0020473090 0.0000000000       0.0008625775    0.0006271120 0.0017436051
+Northern_Tien-Shan 0.0011847316 0.0008625775       0.0000000000    0.0002354655 0.0008810276
+Saur-Tarbagatay    0.0014201970 0.0006271120       0.0002354655    0.0000000000 0.0011164931
+Zhongaria          0.0003037039 0.0017436051       0.0008810276    0.0011164931 0.0000000000
+
+
+P-Values
+                   Altai Kamchatka Northern_Tien-Shan Saur-Tarbagatay Zhongaria
+Altai              1.000     0.122              0.212           0.181     0.716
+Kamchatka          0.122     1.000              0.505           0.646     0.158
+Northern_Tien-Shan 0.212     0.505              1.000           0.829     0.327
+Saur-Tarbagatay    0.181     0.646              0.829           1.000     0.253
+Zhongaria          0.716     0.158              0.327           0.253     1.000
+
+
+=========== VIEW: lateral ===========
+N specimens: 29 
+
+beringianus    collaris isabellinus 
+          2          10          17 
+
+female   male 
+     8     21 
+
+             Altai          Kamchatka Northern_Tien-Shan    Saur-Tarbagatay            Siberia          Zhongaria 
+                 5                  2                  6                  4                  1                 11 
+
+--- Outlier check (Tukey upper fence on distance from mean shape) ---
+Upper fence: 0.1049172 
+Flagged: KAM_23 
+
+--- ANOVA on log centroid size ---
+
+ subspecies 
+            Df  Sum Sq Mean Sq F value  Pr(>F)   
+gdf[[f]]     2 0.09532 0.04766   5.548 0.00985 **
+Residuals   26 0.22335 0.00859                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ sex 
+            Df  Sum Sq Mean Sq F value  Pr(>F)   
+gdf[[f]]     1 0.08831 0.08831   10.35 0.00335 **
+Residuals   27 0.23035 0.00853                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ region 
+            Df Sum Sq  Mean Sq F value Pr(>F)  
+gdf[[f]]     5 0.1427 0.028547   3.732 0.0128 *
+Residuals   23 0.1759 0.007649                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+age classes in this sample:
+
+adult 
+   29 
+Only one age class present: age ANOVA skipped.
+
+--- Shape ~ subspecies + sex + region (Type I, no size) ---
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Analysis of Variance, using Residual Randomization
+Permutation procedure: Randomization of null model residuals 
+Number of permutations: 1001 
+Estimation method: Ordinary Least Squares 
+Sums of Squares and Cross-products: Type I 
+Effect sizes (Z) based on F distributions
+
+           Df       SS        MS     Rsq      F      Z  Pr(>F)  
+subspecies  2 0.022099 0.0110497 0.14118 2.3966 2.1920 0.01199 *
+sex         1 0.008998 0.0089982 0.05748 1.9516 1.5066 0.06793 .
+region      3 0.024006 0.0080019 0.15335 1.7355 1.7982 0.03796 *
+Residuals  22 0.101434 0.0046106 0.64799                        
+Total      28 0.156538                                          
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Call: procD.lm(f1 = shape ~ subspecies + sex + region, iter = n_perm,      SS.type = "I", data = gdf, print.progress = FALSE)
+
+--- Shape ~ logCS + subspecies + sex + region (size first) ---
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 10
+Final X columns (rank): 8
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Analysis of Variance, using Residual Randomization
+Permutation procedure: Randomization of null model residuals 
+Number of permutations: 1001 
+Estimation method: Ordinary Least Squares 
+Sums of Squares and Cross-products: Type I 
+Effect sizes (Z) based on F distributions
+
+           Df       SS        MS     Rsq      F       Z   Pr(>F)   
+logCS       1 0.022303 0.0223033 0.14248 4.8036 3.07071 0.001998 **
+subspecies  2 0.011402 0.0057009 0.07284 1.2278 0.70697 0.249750   
+sex         1 0.005655 0.0056548 0.03612 1.2179 0.65142 0.264735   
+region      3 0.019674 0.0065580 0.12568 1.4124 1.22438 0.116883   
+Residuals  21 0.097504 0.0046430 0.62288                           
+Total      28 0.156538                                             
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Call: procD.lm(f1 = shape ~ logCS + subspecies + sex + region, iter = n_perm,      SS.type = "I", data = gdf, print.progress = FALSE)
+
+--- Sex pairwise (model 1) ---
+
+Pairwise comparisons
+
+Groups: female male 
+
+RRPP: 1001 permutations
+
+LS means:
+Vectors hidden (use show.vectors = TRUE to view)
+
+Pairwise distances between means, plus statistics
+                     d  UCL (95%)          Z    Pr > d
+female:male 0.05269504 0.07332776 -0.5907233 0.7162837
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 8
+Final X columns (rank): 6
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+--- Model without Siberia (N = 28 ) ---
+
+Analysis of Variance, using Residual Randomization
+Permutation procedure: Randomization of null model residuals 
+Number of permutations: 1001 
+Estimation method: Ordinary Least Squares 
+Sums of Squares and Cross-products: Type I 
+Effect sizes (Z) based on F distributions
+
+           Df       SS        MS     Rsq      F      Z  Pr(>F)  
+subspecies  2 0.021018 0.0105090 0.14154 2.2793 2.0173 0.02198 *
+sex         1 0.008998 0.0089982 0.06060 1.9516 1.6201 0.04396 *
+region      2 0.017043 0.0085217 0.11477 1.8483 1.5522 0.06993 .
+Residuals  22 0.101434 0.0046106 0.68309                        
+Total      27 0.148494                                          
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Call: procD.lm(f1 = shape ~ subspecies + sex + region, iter = n_perm,      SS.type = "I", data = gsub, print.progress = FALSE)
+
+--- Pairwise regions (Procrustes distance; last two columns: raw and Bonferroni p) ---
+                                            d  UCL (95%)          Z     Pr > d Bonferroni_p
+Altai:Kamchatka                    0.05914849 0.12087451 -2.2889279 0.99000999    1.0000000
+Altai:Northern_Tien-Shan           0.07680994 0.08162713  1.4241474 0.09190809    0.9190809
+Altai:Saur-Tarbagatay              0.06928153 0.06671802  1.8749843 0.03796204    0.3796204
+Altai:Zhongaria                    0.05826060 0.06930413  0.9514873 0.16583417    1.0000000
+Kamchatka:Northern_Tien-Shan       0.09965945 0.14497246 -0.3211215 0.62937063    1.0000000
+Kamchatka:Saur-Tarbagatay          0.09762462 0.12037142  0.6040711 0.28171828    1.0000000
+Kamchatka:Zhongaria                0.08831575 0.13273309 -0.5806421 0.72027972    1.0000000
+Northern_Tien-Shan:Saur-Tarbagatay 0.04296381 0.08272395 -1.4866151 0.93106893    1.0000000
+Northern_Tien-Shan:Zhongaria       0.04323979 0.05138639  0.9208642 0.16783217    1.0000000
+Saur-Tarbagatay:Zhongaria          0.03724250 0.07363002 -1.5610944 0.93906094    1.0000000
+
+--- Morphological disparity by region ---
+
+Call:
+morphol.disparity(f1 = ms, groups = gsub$region, iter = n_perm_disp,      print.progress = FALSE) 
+
+
+
+Randomized Residual Permutation Procedure Used
+1000 Permutations
+
+Procrustes variances for defined groups
+             Altai          Kamchatka Northern_Tien-Shan    Saur-Tarbagatay          Zhongaria 
+       0.003263490        0.007550638        0.002026750        0.004221178        0.003724576 
+
+
+Pairwise absolute differences between variances
+                          Altai   Kamchatka Northern_Tien-Shan Saur-Tarbagatay    Zhongaria
+Altai              0.0000000000 0.004287148        0.001236740    0.0009576872 0.0004610862
+Kamchatka          0.0042871477 0.000000000        0.005523888    0.0033294605 0.0038260615
+Northern_Tien-Shan 0.0012367402 0.005523888        0.000000000    0.0021944275 0.0016978264
+Saur-Tarbagatay    0.0009576872 0.003329461        0.002194427    0.0000000000 0.0004966010
+Zhongaria          0.0004610862 0.003826062        0.001697826    0.0004966010 0.0000000000
+
+
+P-Values
+                   Altai Kamchatka Northern_Tien-Shan Saur-Tarbagatay Zhongaria
+Altai              1.000     0.017              0.321           0.474     0.670
+Kamchatka          0.017     1.000              0.001           0.051     0.021
+Northern_Tien-Shan 0.321     0.001              1.000           0.075     0.099
+Saur-Tarbagatay    0.474     0.051              0.075           1.000     0.687
+Zhongaria          0.670     0.021              0.099           0.687     1.000
+
+
+
+Call:
+morphol.disparity(f1 = ms, groups = gsub$region, iter = n_perm_disp,      print.progress = FALSE) 
+
+
+
+Randomized Residual Permutation Procedure Used
+1000 Permutations
+
+Procrustes variances for defined groups
+             Altai          Kamchatka Northern_Tien-Shan    Saur-Tarbagatay          Zhongaria 
+       0.003263490        0.007550638        0.002026750        0.004221178        0.003724576 
+
+
+Pairwise absolute differences between variances
+                          Altai   Kamchatka Northern_Tien-Shan Saur-Tarbagatay    Zhongaria
+Altai              0.0000000000 0.004287148        0.001236740    0.0009576872 0.0004610862
+Kamchatka          0.0042871477 0.000000000        0.005523888    0.0033294605 0.0038260615
+Northern_Tien-Shan 0.0012367402 0.005523888        0.000000000    0.0021944275 0.0016978264
+Saur-Tarbagatay    0.0009576872 0.003329461        0.002194427    0.0000000000 0.0004966010
+Zhongaria          0.0004610862 0.003826062        0.001697826    0.0004966010 0.0000000000
+
+
+P-Values
+                   Altai Kamchatka Northern_Tien-Shan Saur-Tarbagatay Zhongaria
+Altai              1.000     0.017              0.321           0.474     0.670
+Kamchatka          0.017     1.000              0.001           0.051     0.021
+Northern_Tien-Shan 0.321     0.001              1.000           0.075     0.099
+Saur-Tarbagatay    0.474     0.051              0.075           1.000     0.687
+Zhongaria          0.670     0.021              0.099           0.687     1.000
+
+
+=========== VIEW: ventral ===========
+N specimens: 30 
+
+beringianus    collaris isabellinus 
+          2          11          17 
+
+female   male 
+     8     22 
+
+             Altai          Kamchatka Northern_Tien-Shan    Saur-Tarbagatay            Siberia          Zhongaria 
+                 6                  2                  6                  4                  1                 11 
+
+--- Outlier check (Tukey upper fence on distance from mean shape) ---
+Upper fence: 0.06950842 
+Flagged: DZH_1 
+
+--- ANOVA on log centroid size ---
+
+ subspecies 
+            Df Sum Sq Mean Sq F value Pr(>F)  
+gdf[[f]]     2 0.0766 0.03830   3.204 0.0564 .
+Residuals   27 0.3227 0.01195                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ sex 
+            Df Sum Sq Mean Sq F value Pr(>F)  
+gdf[[f]]     1 0.0611 0.06107   5.056 0.0326 *
+Residuals   28 0.3382 0.01208                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ region 
+            Df Sum Sq Mean Sq F value Pr(>F)  
+gdf[[f]]     5 0.1334 0.02669   2.409 0.0662 .
+Residuals   24 0.2659 0.01108                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+age classes in this sample:
+
+adult 
+   30 
+Only one age class present: age ANOVA skipped.
+
+--- Shape ~ subspecies + sex + region (Type I, no size) ---
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Analysis of Variance, using Residual Randomization
+Permutation procedure: Randomization of null model residuals 
+Number of permutations: 1001 
+Estimation method: Ordinary Least Squares 
+Sums of Squares and Cross-products: Type I 
+Effect sizes (Z) based on F distributions
+
+           Df       SS        MS     Rsq      F        Z  Pr(>F)  
+subspecies  2 0.003581 0.0017905 0.07163 1.0608  0.39954 0.32667  
+sex         1 0.003032 0.0030319 0.06064 1.7961  1.70007 0.03696 *
+region      3 0.004559 0.0015196 0.09119 0.9003 -0.12991 0.56444  
+Residuals  23 0.038824 0.0016880 0.77654                          
+Total      29 0.049996                                            
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Call: procD.lm(f1 = shape ~ subspecies + sex + region, iter = n_perm,      SS.type = "I", data = gdf, print.progress = FALSE)
+
+--- Shape ~ logCS + subspecies + sex + region (size first) ---
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 10
+Final X columns (rank): 8
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Analysis of Variance, using Residual Randomization
+Permutation procedure: Randomization of null model residuals 
+Number of permutations: 1001 
+Estimation method: Ordinary Least Squares 
+Sums of Squares and Cross-products: Type I 
+Effect sizes (Z) based on F distributions
+
+           Df       SS        MS     Rsq      F        Z  Pr(>F)  
+logCS       1 0.003172 0.0031720 0.06344 1.9367  1.88294 0.03297 *
+subspecies  2 0.002899 0.0014494 0.05798 0.8850 -0.19165 0.57942  
+sex         1 0.003037 0.0030368 0.06074 1.8542  1.71844 0.04695 *
+region      3 0.004856 0.0016188 0.09713 0.9884  0.14044 0.43556  
+Residuals  22 0.036032 0.0016378 0.72070                          
+Total      29 0.049996                                            
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Call: procD.lm(f1 = shape ~ logCS + subspecies + sex + region, iter = n_perm,      SS.type = "I", data = gdf, print.progress = FALSE)
+
+--- Sex pairwise (model 1) ---
+
+Pairwise comparisons
+
+Groups: female male 
+
+RRPP: 1001 permutations
+
+LS means:
+Vectors hidden (use show.vectors = TRUE to view)
+
+Pairwise distances between means, plus statistics
+                     d  UCL (95%)         Z    Pr > d
+female:male 0.02052388 0.03188472 -1.351362 0.9040959
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 8
+Final X columns (rank): 6
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+--- Model without Siberia (N = 29 ) ---
+
+Analysis of Variance, using Residual Randomization
+Permutation procedure: Randomization of null model residuals 
+Number of permutations: 1001 
+Estimation method: Ordinary Least Squares 
+Sums of Squares and Cross-products: Type I 
+Effect sizes (Z) based on F distributions
+
+           Df       SS        MS     Rsq      F        Z  Pr(>F)  
+subspecies  2 0.003511 0.0017556 0.07275 1.0400  0.31377 0.37962  
+sex         1 0.003032 0.0030319 0.06282 1.7961  1.64946 0.04795 *
+region      2 0.002894 0.0014469 0.05996 0.8572 -0.31495 0.62338  
+Residuals  23 0.038824 0.0016880 0.80446                          
+Total      28 0.048261                                            
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Call: procD.lm(f1 = shape ~ subspecies + sex + region, iter = n_perm,      SS.type = "I", data = gsub, print.progress = FALSE)
+
+--- Pairwise regions (Procrustes distance; last two columns: raw and Bonferroni p) ---
+                                            d  UCL (95%)           Z    Pr > d Bonferroni_p
+Altai:Kamchatka                    0.04005834 0.06092837 -0.82851398 0.7922078            1
+Altai:Northern_Tien-Shan           0.02287520 0.03363477 -0.87369016 0.8081918            1
+Altai:Saur-Tarbagatay              0.02477849 0.03272344  0.20964099 0.4185814            1
+Altai:Zhongaria                    0.02247723 0.03232772 -0.73374581 0.7532468            1
+Kamchatka:Northern_Tien-Shan       0.03769671 0.05971471 -1.05242996 0.8411588            1
+Kamchatka:Saur-Tarbagatay          0.03239713 0.06326052 -2.21913690 0.9900100            1
+Kamchatka:Zhongaria                0.03157925 0.05702457 -1.57011053 0.9390609            1
+Northern_Tien-Shan:Saur-Tarbagatay 0.02137122 0.03733482 -1.57878718 0.9390609            1
+Northern_Tien-Shan:Zhongaria       0.02073894 0.02777161  0.07804807 0.4895105            1
+Saur-Tarbagatay:Zhongaria          0.02135764 0.03521698 -1.36529507 0.9180819            1
+
+--- Morphological disparity by region ---
+
+Call:
+morphol.disparity(f1 = ms, groups = gsub$region, iter = n_perm_disp,      print.progress = FALSE) 
+
+
+
+Randomized Residual Permutation Procedure Used
+1000 Permutations
+
+Procrustes variances for defined groups
+             Altai          Kamchatka Northern_Tien-Shan    Saur-Tarbagatay          Zhongaria 
+      0.0015956594       0.0006831272       0.0011585798       0.0009791240       0.0015468766 
+
+
+Pairwise absolute differences between variances
+                          Altai    Kamchatka Northern_Tien-Shan Saur-Tarbagatay    Zhongaria
+Altai              0.0000000000 0.0009125322       0.0004370796    0.0006165354 0.0000487828
+Kamchatka          0.0009125322 0.0000000000       0.0004754526    0.0002959969 0.0008637494
+Northern_Tien-Shan 0.0004370796 0.0004754526       0.0000000000    0.0001794558 0.0003882968
+Saur-Tarbagatay    0.0006165354 0.0002959969       0.0001794558    0.0000000000 0.0005677526
+Zhongaria          0.0000487828 0.0008637494       0.0003882968    0.0005677526 0.0000000000
+
+
+P-Values
+                   Altai Kamchatka Northern_Tien-Shan Saur-Tarbagatay Zhongaria
+Altai              1.000     0.224              0.496           0.375     0.934
+Kamchatka          0.224     1.000              0.474           0.658     0.199
+Northern_Tien-Shan 0.496     0.474              1.000           0.765     0.519
+Saur-Tarbagatay    0.375     0.658              0.765           1.000     0.340
+Zhongaria          0.934     0.199              0.519           0.340     1.000
+
+
+
+Call:
+morphol.disparity(f1 = ms, groups = gsub$region, iter = n_perm_disp,      print.progress = FALSE) 
+
+
+
+Randomized Residual Permutation Procedure Used
+1000 Permutations
+
+Procrustes variances for defined groups
+             Altai          Kamchatka Northern_Tien-Shan    Saur-Tarbagatay          Zhongaria 
+      0.0015956594       0.0006831272       0.0011585798       0.0009791240       0.0015468766 
+
+
+Pairwise absolute differences between variances
+                          Altai    Kamchatka Northern_Tien-Shan Saur-Tarbagatay    Zhongaria
+Altai              0.0000000000 0.0009125322       0.0004370796    0.0006165354 0.0000487828
+Kamchatka          0.0009125322 0.0000000000       0.0004754526    0.0002959969 0.0008637494
+Northern_Tien-Shan 0.0004370796 0.0004754526       0.0000000000    0.0001794558 0.0003882968
+Saur-Tarbagatay    0.0006165354 0.0002959969       0.0001794558    0.0000000000 0.0005677526
+Zhongaria          0.0000487828 0.0008637494       0.0003882968    0.0005677526 0.0000000000
+
+
+P-Values
+                   Altai Kamchatka Northern_Tien-Shan Saur-Tarbagatay Zhongaria
+Altai              1.000     0.224              0.496           0.375     0.934
+Kamchatka          0.224     1.000              0.474           0.658     0.199
+Northern_Tien-Shan 0.496     0.474              1.000           0.765     0.519
+Saur-Tarbagatay    0.375     0.658              0.765           1.000     0.340
+Zhongaria          0.934     0.199              0.519           0.340     1.000
+
+
+Done. Send me results_dorsal.txt, results_lateral.txt and results_ventral.txt
+=========== VIEW: dorsal ===========
+N specimens: 31  landmarks: 12 
+
+--- PCA: variance explained ---
+
+Ordination type: Principal Component Analysis 
+Centering by OLS mean
+Orthogonal projection of OLS residuals
+Number of observations: 31 
+Number of vectors 20 
+
+Importance of Components:
+                             Comp1        Comp2        Comp3        Comp4        Comp5        Comp6        Comp7        Comp8
+Eigenvalues            0.001329285 0.0009505914 0.0003856514 0.0003096489 0.0001938132 0.0001564338 0.0001494924 7.091772e-05
+Proportion of Variance 0.351090673 0.2510701786 0.1018582352 0.0817844680 0.0511899518 0.0413172929 0.0394839372 1.873079e-02
+Cumulative Proportion  0.351090673 0.6021608515 0.7040190867 0.7858035547 0.8369935065 0.8783107994 0.9177947366 9.365255e-01
+                              Comp9       Comp10       Comp11       Comp12       Comp13       Comp14       Comp15       Comp16
+Eigenvalues            6.241838e-05 5.436809e-05 3.114643e-05 2.520263e-05 2.068071e-05 1.659812e-05 1.161044e-05 0.0000069073
+Proportion of Variance 1.648594e-02 1.435970e-02 8.226395e-03 6.656518e-03 5.462190e-03 4.383896e-03 3.066550e-03 0.0018243561
+Cumulative Proportion  9.530115e-01 9.673712e-01 9.755976e-01 9.822541e-01 9.877163e-01 9.921002e-01 9.951667e-01 0.9969910672
+                             Comp17       Comp18       Comp19       Comp20
+Eigenvalues            5.105306e-06 3.783976e-06 1.836277e-06 6.667362e-07
+Proportion of Variance 1.348413e-03 9.994236e-04 4.849976e-04 1.760983e-04
+Cumulative Proportion  9.983395e-01 9.993389e-01 9.998239e-01 1.000000e+00
+$PC.summary
+                             Comp1        Comp2        Comp3        Comp4        Comp5        Comp6        Comp7        Comp8
+Eigenvalues            0.001329285 0.0009505914 0.0003856514 0.0003096489 0.0001938132 0.0001564338 0.0001494924 7.091772e-05
+Proportion of Variance 0.351090673 0.2510701786 0.1018582352 0.0817844680 0.0511899518 0.0413172929 0.0394839372 1.873079e-02
+Cumulative Proportion  0.351090673 0.6021608515 0.7040190867 0.7858035547 0.8369935065 0.8783107994 0.9177947366 9.365255e-01
+                              Comp9       Comp10       Comp11       Comp12       Comp13       Comp14       Comp15       Comp16
+Eigenvalues            6.241838e-05 5.436809e-05 3.114643e-05 2.520263e-05 2.068071e-05 1.659812e-05 1.161044e-05 0.0000069073
+Proportion of Variance 1.648594e-02 1.435970e-02 8.226395e-03 6.656518e-03 5.462190e-03 4.383896e-03 3.066550e-03 0.0018243561
+Cumulative Proportion  9.530115e-01 9.673712e-01 9.755976e-01 9.822541e-01 9.877163e-01 9.921002e-01 9.951667e-01 0.9969910672
+                             Comp17       Comp18       Comp19       Comp20
+Eigenvalues            5.105306e-06 3.783976e-06 1.836277e-06 6.667362e-07
+Proportion of Variance 1.348413e-03 9.994236e-04 4.849976e-04 1.760983e-04
+Cumulative Proportion  9.983395e-01 9.993389e-01 9.998239e-01 1.000000e+00
+
+$Ancestor.summary
+NULL
+
+
+--- Landmark contribution to PC1 and PC2 (largest first; landmark numbers as in Table 1) ---
+
+PC 1 
+  LM7   LM6   LM8  LM11   LM9   LM3   LM5   LM4  LM10  LM12   LM1   LM2 
+0.801 0.387 0.254 0.217 0.191 0.157 0.126 0.095 0.068 0.059 0.049 0.034 
+
+PC 2 
+  LM6   LM1   LM9   LM7   LM2  LM10  LM11   LM3  LM12   LM8   LM5   LM4 
+0.594 0.374 0.357 0.328 0.298 0.244 0.195 0.185 0.162 0.142 0.062 0.018 
+
+--- Landmark displacement between regional mean shapes ---
+
+ Altai vs Saur-Tarbagatay 
+   LM6    LM7   LM11   LM10    LM5    LM3    LM9    LM1   LM12    LM8    LM2    LM4 
+0.0313 0.0289 0.0202 0.0174 0.0132 0.0128 0.0118 0.0108 0.0105 0.0095 0.0057 0.0054 
+
+ Northern_Tien-Shan vs Zhongaria 
+   LM7    LM9    LM2    LM1   LM10   LM11    LM6   LM12    LM4    LM8    LM5    LM3 
+0.0270 0.0179 0.0151 0.0142 0.0140 0.0138 0.0123 0.0079 0.0073 0.0062 0.0036 0.0022 
+=========== VIEW: lateral ===========
+=========== VIEW: dorsal ===========
+N specimens: 31  landmarks: 12 
+
+--- PCA: variance explained ---
+
+Ordination type: Principal Component Analysis 
+Centering by OLS mean
+Orthogonal projection of OLS residuals
+Number of observations: 31 
+Number of vectors 20 
+
+Importance of Components:
+                             Comp1        Comp2        Comp3        Comp4        Comp5        Comp6        Comp7        Comp8
+Eigenvalues            0.001329285 0.0009505914 0.0003856514 0.0003096489 0.0001938132 0.0001564338 0.0001494924 7.091772e-05
+Proportion of Variance 0.351090673 0.2510701786 0.1018582352 0.0817844680 0.0511899518 0.0413172929 0.0394839372 1.873079e-02
+Cumulative Proportion  0.351090673 0.6021608515 0.7040190867 0.7858035547 0.8369935065 0.8783107994 0.9177947366 9.365255e-01
+                              Comp9       Comp10       Comp11       Comp12       Comp13       Comp14       Comp15       Comp16
+Eigenvalues            6.241838e-05 5.436809e-05 3.114643e-05 2.520263e-05 2.068071e-05 1.659812e-05 1.161044e-05 0.0000069073
+Proportion of Variance 1.648594e-02 1.435970e-02 8.226395e-03 6.656518e-03 5.462190e-03 4.383896e-03 3.066550e-03 0.0018243561
+Cumulative Proportion  9.530115e-01 9.673712e-01 9.755976e-01 9.822541e-01 9.877163e-01 9.921002e-01 9.951667e-01 0.9969910672
+                             Comp17       Comp18       Comp19       Comp20
+Eigenvalues            5.105306e-06 3.783976e-06 1.836277e-06 6.667362e-07
+Proportion of Variance 1.348413e-03 9.994236e-04 4.849976e-04 1.760983e-04
+Cumulative Proportion  9.983395e-01 9.993389e-01 9.998239e-01 1.000000e+00
+$PC.summary
+                             Comp1        Comp2        Comp3        Comp4        Comp5        Comp6        Comp7        Comp8
+Eigenvalues            0.001329285 0.0009505914 0.0003856514 0.0003096489 0.0001938132 0.0001564338 0.0001494924 7.091772e-05
+Proportion of Variance 0.351090673 0.2510701786 0.1018582352 0.0817844680 0.0511899518 0.0413172929 0.0394839372 1.873079e-02
+Cumulative Proportion  0.351090673 0.6021608515 0.7040190867 0.7858035547 0.8369935065 0.8783107994 0.9177947366 9.365255e-01
+                              Comp9       Comp10       Comp11       Comp12       Comp13       Comp14       Comp15       Comp16
+Eigenvalues            6.241838e-05 5.436809e-05 3.114643e-05 2.520263e-05 2.068071e-05 1.659812e-05 1.161044e-05 0.0000069073
+Proportion of Variance 1.648594e-02 1.435970e-02 8.226395e-03 6.656518e-03 5.462190e-03 4.383896e-03 3.066550e-03 0.0018243561
+Cumulative Proportion  9.530115e-01 9.673712e-01 9.755976e-01 9.822541e-01 9.877163e-01 9.921002e-01 9.951667e-01 0.9969910672
+                             Comp17       Comp18       Comp19       Comp20
+Eigenvalues            5.105306e-06 3.783976e-06 1.836277e-06 6.667362e-07
+Proportion of Variance 1.348413e-03 9.994236e-04 4.849976e-04 1.760983e-04
+Cumulative Proportion  9.983395e-01 9.993389e-01 9.998239e-01 1.000000e+00
+
+$Ancestor.summary
+NULL
+
+
+--- Landmark contribution to PC1 and PC2 (largest first; landmark numbers as in Table 1) ---
+
+PC 1 
+  LM7   LM6   LM8  LM11   LM9   LM3   LM5   LM4  LM10  LM12   LM1   LM2 
+0.801 0.387 0.254 0.217 0.191 0.157 0.126 0.095 0.068 0.059 0.049 0.034 
+
+PC 2 
+  LM6   LM1   LM9   LM7   LM2  LM10  LM11   LM3  LM12   LM8   LM5   LM4 
+0.594 0.374 0.357 0.328 0.298 0.244 0.195 0.185 0.162 0.142 0.062 0.018 
+
+--- Landmark displacement between regional mean shapes ---
+
+ Altai vs Saur-Tarbagatay 
+   LM6    LM7   LM11   LM10    LM5    LM3    LM9    LM1   LM12    LM8    LM2    LM4 
+0.0313 0.0289 0.0202 0.0174 0.0132 0.0128 0.0118 0.0108 0.0105 0.0095 0.0057 0.0054 
+
+ Northern_Tien-Shan vs Zhongaria 
+   LM7    LM9    LM2    LM1   LM10   LM11    LM6   LM12    LM4    LM8    LM5    LM3 
+0.0270 0.0179 0.0151 0.0142 0.0140 0.0138 0.0123 0.0079 0.0073 0.0062 0.0036 0.0022 
+=========== VIEW: lateral ===========
+N specimens: 29  landmarks: 19 
+
+--- PCA: variance explained ---
+
+Ordination type: Principal Component Analysis 
+Centering by OLS mean
+Orthogonal projection of OLS residuals
+Number of observations: 29 
+Number of vectors 28 
+
+Importance of Components:
+                             Comp1      Comp2        Comp3       Comp4        Comp5        Comp6        Comp7        Comp8       Comp9
+Eigenvalues            0.001988102 0.00107507 0.0004443165 0.000350875 0.0002932637 0.0002603977 0.0002444969 0.0002008515 0.000147565
+Proportion of Variance 0.355613440 0.19229870 0.0794752615 0.062761309 0.0524563295 0.0465775619 0.0437333720 0.0359264801 0.026395071
+Cumulative Proportion  0.355613440 0.54791214 0.6273874031 0.690148713 0.7426050421 0.7891826040 0.8329159760 0.8688424561 0.895237527
+                             Comp10       Comp11       Comp12       Comp13       Comp14       Comp15       Comp16       Comp17
+Eigenvalues            0.0001085883 9.633212e-05 7.568604e-05 7.023708e-05 0.0000563337 4.771839e-05 0.0000258574 2.074125e-05
+Proportion of Variance 0.0194232769 1.723101e-02 1.353802e-02 1.256337e-02 0.0100764569 8.535428e-03 0.0046251345 3.710005e-03
+Cumulative Proportion  0.9146608038 9.318918e-01 9.454298e-01 9.579932e-01 0.9680696568 9.766051e-01 0.9812302194 9.849402e-01
+                             Comp18       Comp19       Comp20       Comp21       Comp22       Comp23       Comp24       Comp25
+Eigenvalues            1.756923e-05 1.606217e-05 1.337162e-05 9.121626e-06 8.802648e-06 6.102716e-06 4.227304e-06 3.657526e-06
+Proportion of Variance 3.142623e-03 2.873054e-03 2.391793e-03 1.631593e-03 1.574537e-03 1.091598e-03 7.561414e-04 6.542248e-04
+Cumulative Proportion  9.880828e-01 9.909559e-01 9.933477e-01 9.949793e-01 9.965538e-01 9.976454e-01 9.984016e-01 9.990558e-01
+                             Comp26       Comp27       Comp28
+Eigenvalues            3.311301e-06 1.584288e-06 3.831455e-07
+Proportion of Variance 5.922952e-04 2.833829e-04 6.853356e-05
+Cumulative Proportion  9.996481e-01 9.999315e-01 1.000000e+00
+$PC.summary
+                             Comp1      Comp2        Comp3       Comp4        Comp5        Comp6        Comp7        Comp8       Comp9
+Eigenvalues            0.001988102 0.00107507 0.0004443165 0.000350875 0.0002932637 0.0002603977 0.0002444969 0.0002008515 0.000147565
+Proportion of Variance 0.355613440 0.19229870 0.0794752615 0.062761309 0.0524563295 0.0465775619 0.0437333720 0.0359264801 0.026395071
+Cumulative Proportion  0.355613440 0.54791214 0.6273874031 0.690148713 0.7426050421 0.7891826040 0.8329159760 0.8688424561 0.895237527
+                             Comp10       Comp11       Comp12       Comp13       Comp14       Comp15       Comp16       Comp17
+Eigenvalues            0.0001085883 9.633212e-05 7.568604e-05 7.023708e-05 0.0000563337 4.771839e-05 0.0000258574 2.074125e-05
+Proportion of Variance 0.0194232769 1.723101e-02 1.353802e-02 1.256337e-02 0.0100764569 8.535428e-03 0.0046251345 3.710005e-03
+Cumulative Proportion  0.9146608038 9.318918e-01 9.454298e-01 9.579932e-01 0.9680696568 9.766051e-01 0.9812302194 9.849402e-01
+                             Comp18       Comp19       Comp20       Comp21       Comp22       Comp23       Comp24       Comp25
+Eigenvalues            1.756923e-05 1.606217e-05 1.337162e-05 9.121626e-06 8.802648e-06 6.102716e-06 4.227304e-06 3.657526e-06
+Proportion of Variance 3.142623e-03 2.873054e-03 2.391793e-03 1.631593e-03 1.574537e-03 1.091598e-03 7.561414e-04 6.542248e-04
+Cumulative Proportion  9.880828e-01 9.909559e-01 9.933477e-01 9.949793e-01 9.965538e-01 9.976454e-01 9.984016e-01 9.990558e-01
+                             Comp26       Comp27       Comp28
+Eigenvalues            3.311301e-06 1.584288e-06 3.831455e-07
+Proportion of Variance 5.922952e-04 2.833829e-04 6.853356e-05
+Cumulative Proportion  9.996481e-01 9.999315e-01 1.000000e+00
+
+$Ancestor.summary
+NULL
+
+
+--- Landmark contribution to PC1 and PC2 (largest first; landmark numbers as in Table 1) ---
+
+PC 1 
+  LM9  LM14  LM10  LM15   LM1  LM18   LM8  LM17  LM12   LM3   LM2  LM13  LM19   LM7   LM4  LM16  LM11   LM6   LM5 
+0.545 0.433 0.378 0.306 0.256 0.199 0.189 0.155 0.153 0.144 0.129 0.123 0.109 0.095 0.075 0.073 0.067 0.036 0.032 
+
+PC 2 
+  LM9  LM10  LM14   LM1  LM15   LM6  LM18  LM12   LM2   LM8  LM16  LM13   LM3  LM11  LM17  LM19   LM5   LM7   LM4 
+0.486 0.471 0.414 0.273 0.224 0.222 0.211 0.162 0.161 0.154 0.135 0.125 0.119 0.095 0.082 0.062 0.058 0.056 0.054 
+
+--- Landmark displacement between regional mean shapes ---
+
+ Altai vs Saur-Tarbagatay 
+   LM9   LM10    LM1   LM14   LM15   LM12   LM18    LM8   LM11   LM16   LM19   LM17   LM13    LM3    LM2    LM5    LM6    LM4    LM7 
+0.0365 0.0297 0.0235 0.0192 0.0179 0.0164 0.0155 0.0134 0.0118 0.0116 0.0106 0.0092 0.0078 0.0073 0.0064 0.0035 0.0032 0.0021 0.0020 
+
+ Northern_Tien-Shan vs Zhongaria 
+   LM9   LM14   LM15    LM7   LM10   LM16   LM13   LM17    LM1    LM8   LM18   LM11    LM2   LM19   LM12    LM4    LM3    LM5    LM6 
+0.0212 0.0138 0.0135 0.0130 0.0129 0.0124 0.0110 0.0099 0.0091 0.0088 0.0065 0.0060 0.0052 0.0048 0.0040 0.0033 0.0033 0.0029 0.0018 
+=========== VIEW: ventral ===========
+N specimens: 30  landmarks: 22 
+
+--- PCA: variance explained ---
+
+Ordination type: Principal Component Analysis 
+Centering by OLS mean
+Orthogonal projection of OLS residuals
+Number of observations: 30 
+Number of vectors 29 
+
+Importance of Components:
+                              Comp1        Comp2        Comp3       Comp4        Comp5        Comp6        Comp7        Comp8
+Eigenvalues            0.0004146515 0.0002330843 0.0002112943 0.000186795 0.0001178579 9.190031e-05 8.637947e-05 6.834149e-05
+Proportion of Variance 0.2405183750 0.1352004076 0.1225611697 0.108350349 0.0683634232 5.330672e-02 5.010437e-02 3.964145e-02
+Cumulative Proportion  0.2405183750 0.3757187826 0.4982799523 0.606630301 0.6749937245 7.283004e-01 7.784048e-01 8.180463e-01
+                              Comp9       Comp10      Comp11       Comp12       Comp13       Comp14       Comp15       Comp16
+Eigenvalues            6.242039e-05 4.451058e-05 0.000038846 2.871799e-05 2.274086e-05 2.028059e-05 1.887198e-05 1.740872e-05
+Proportion of Variance 3.620692e-02 2.581834e-02 0.022532601 1.665785e-02 1.319083e-02 1.176375e-02 1.094668e-02 1.009792e-02
+Cumulative Proportion  8.542532e-01 8.800715e-01 0.902604114 9.192620e-01 9.324528e-01 9.442165e-01 9.551632e-01 9.652611e-01
+                             Comp17       Comp18       Comp19       Comp20       Comp21       Comp22       Comp23       Comp24
+Eigenvalues            1.144667e-05 8.872755e-06 8.433894e-06 5.712148e-06 5.255010e-06 4.849580e-06 3.895506e-06 3.389189e-06
+Proportion of Variance 6.639632e-03 5.146637e-03 4.892075e-03 3.313328e-03 3.048166e-03 2.812996e-03 2.259586e-03 1.965897e-03
+Cumulative Proportion  9.719008e-01 9.770474e-01 9.819395e-01 9.852528e-01 9.883010e-01 9.911140e-01 9.933736e-01 9.953395e-01
+                             Comp25       Comp26       Comp27       Comp28       Comp29
+Eigenvalues            2.423961e-06 1.929835e-06 1.815665e-06 1.236189e-06 6.290765e-07
+Proportion of Variance 1.406018e-03 1.119400e-03 1.053176e-03 7.170509e-04 3.648955e-04
+Cumulative Proportion  9.967455e-01 9.978649e-01 9.989181e-01 9.996351e-01 1.000000e+00
+$PC.summary
+                              Comp1        Comp2        Comp3       Comp4        Comp5        Comp6        Comp7        Comp8
+Eigenvalues            0.0004146515 0.0002330843 0.0002112943 0.000186795 0.0001178579 9.190031e-05 8.637947e-05 6.834149e-05
+Proportion of Variance 0.2405183750 0.1352004076 0.1225611697 0.108350349 0.0683634232 5.330672e-02 5.010437e-02 3.964145e-02
+Cumulative Proportion  0.2405183750 0.3757187826 0.4982799523 0.606630301 0.6749937245 7.283004e-01 7.784048e-01 8.180463e-01
+                              Comp9       Comp10      Comp11       Comp12       Comp13       Comp14       Comp15       Comp16
+Eigenvalues            6.242039e-05 4.451058e-05 0.000038846 2.871799e-05 2.274086e-05 2.028059e-05 1.887198e-05 1.740872e-05
+Proportion of Variance 3.620692e-02 2.581834e-02 0.022532601 1.665785e-02 1.319083e-02 1.176375e-02 1.094668e-02 1.009792e-02
+Cumulative Proportion  8.542532e-01 8.800715e-01 0.902604114 9.192620e-01 9.324528e-01 9.442165e-01 9.551632e-01 9.652611e-01
+                             Comp17       Comp18       Comp19       Comp20       Comp21       Comp22       Comp23       Comp24
+Eigenvalues            1.144667e-05 8.872755e-06 8.433894e-06 5.712148e-06 5.255010e-06 4.849580e-06 3.895506e-06 3.389189e-06
+Proportion of Variance 6.639632e-03 5.146637e-03 4.892075e-03 3.313328e-03 3.048166e-03 2.812996e-03 2.259586e-03 1.965897e-03
+Cumulative Proportion  9.719008e-01 9.770474e-01 9.819395e-01 9.852528e-01 9.883010e-01 9.911140e-01 9.933736e-01 9.953395e-01
+                             Comp25       Comp26       Comp27       Comp28       Comp29
+Eigenvalues            2.423961e-06 1.929835e-06 1.815665e-06 1.236189e-06 6.290765e-07
+Proportion of Variance 1.406018e-03 1.119400e-03 1.053176e-03 7.170509e-04 3.648955e-04
+Cumulative Proportion  9.967455e-01 9.978649e-01 9.989181e-01 9.996351e-01 1.000000e+00
+
+$Ancestor.summary
+NULL
+
+
+--- Landmark contribution to PC1 and PC2 (largest first; landmark numbers as in Table 1) ---
+
+PC 1 
+  LM7   LM9  LM10  LM18  LM15  LM11  LM20  LM12  LM13  LM17  LM19  LM16  LM21   LM3  LM14   LM5   LM6   LM1  LM22   LM2   LM8   LM4 
+0.483 0.450 0.404 0.379 0.258 0.200 0.195 0.164 0.130 0.109 0.108 0.106 0.105 0.086 0.059 0.057 0.050 0.049 0.045 0.028 0.020 0.005 
+
+PC 2 
+ LM18  LM15  LM17   LM7  LM14  LM21  LM20   LM6  LM12  LM19  LM13   LM9   LM5   LM4   LM2  LM22   LM8  LM10   LM1  LM16   LM3  LM11 
+0.769 0.293 0.243 0.232 0.196 0.177 0.152 0.138 0.125 0.123 0.120 0.102 0.099 0.095 0.076 0.066 0.064 0.054 0.051 0.043 0.026 0.024 
+
+--- Landmark displacement between regional mean shapes ---
+
+ Altai vs Saur-Tarbagatay 
+   LM9   LM15   LM10   LM18   LM17   LM11   LM14    LM2   LM12   LM19   LM13    LM8    LM6    LM1    LM5   LM20    LM4    LM7   LM16 
+0.0124 0.0122 0.0079 0.0076 0.0064 0.0055 0.0043 0.0041 0.0039 0.0039 0.0037 0.0029 0.0025 0.0022 0.0022 0.0022 0.0019 0.0017 0.0012 
+  LM22   LM21    LM3 
+0.0009 0.0009 0.0007 
+
+ Northern_Tien-Shan vs Zhongaria 
+   LM7   LM20    LM3   LM21    LM8   LM12    LM2    LM1   LM19   LM11   LM18   LM13   LM15   LM16   LM17    LM5   LM10   LM14   LM22 
+0.0086 0.0076 0.0072 0.0055 0.0055 0.0052 0.0050 0.0047 0.0046 0.0045 0.0044 0.0039 0.0027 0.0025 0.0022 0.0021 0.0019 0.0018 0.0015 
+   LM4    LM6    LM9 
+0.0014 0.0010 0.0009 
+Done. Send the pca_*.txt files and the png files.
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+ 0.0029 0.0025 0.0022 0.0022 0.0022 0.0019 0.0017 0.0012 
+  LM22   LM21    LM3 
+0.0009 0.0009 0.0007 
+
+ Northern_Tien-Shan vs Zhongaria 
+   LM7   LM20    LM3   LM21    LM8   LM12    LM2    LM1   LM19   LM11   LM18   LM13   LM15   LM16   LM17    LM5   LM10   LM14   LM22 
+0.0086 0.0076 0.0072 0.0055 0.0055 0.0052 0.0050 0.0047 0.0046 0.0045 0.0044 0.0039 0.0027 0.0025 0.0022 0.0021 0.0019 0.0018 0.0015 
+   LM4    LM6    LM9 
+0.0014 0.0010 0.0009 
+Done. Send the pca_*.txt files and the png files.
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+    LM5   LM10   LM14   LM22 
+0.0086 0.0076 0.0072 0.0055 0.0055 0.0052 0.0050 0.0047 0.0046 0.0045 0.0044 0.0039 0.0027 0.0025 0.0022 0.0021 0.0019 0.0018 0.0015 
+   LM4    LM6    LM9 
+0.0014 0.0010 0.0009 
+Done. Send the pca_*.txt files and the png files.
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+  LM3   LM21    LM8   LM12    LM2    LM1   LM19   LM11   LM18   LM13   LM15   LM16   LM17    LM5   LM10   LM14   LM22 
+0.0086 0.0076 0.0072 0.0055 0.0055 0.0052 0.0050 0.0047 0.0046 0.0045 0.0044 0.0039 0.0027 0.0025 0.0022 0.0021 0.0019 0.0018 0.0015 
+   LM4    LM6    LM9 
+0.0014 0.0010 0.0009 
+Done. Send the pca_*.txt files and theDone. Send th
+Warning: Because variables in the li
+Warning: Because variab
+the linear model design has been tru
+the linear model design has 
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of fre
+Check coefficients or degrees of fre
+Check coefficients or degrees of freedom in ANOVA to see changes.
+

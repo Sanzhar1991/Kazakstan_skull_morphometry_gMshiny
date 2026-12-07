@@ -1,0 +1,61 @@
+=========== VIEW: dorsal ===========
+N specimens: 31  landmarks: 12 
+
+--- PCA: variance explained ---
+
+Ordination type: Principal Component Analysis 
+Centering by OLS mean
+Orthogonal projection of OLS residuals
+Number of observations: 31 
+Number of vectors 20 
+
+Importance of Components:
+                             Comp1        Comp2        Comp3        Comp4        Comp5        Comp6        Comp7        Comp8
+Eigenvalues            0.001329285 0.0009505914 0.0003856514 0.0003096489 0.0001938132 0.0001564338 0.0001494924 7.091772e-05
+Proportion of Variance 0.351090673 0.2510701786 0.1018582352 0.0817844680 0.0511899518 0.0413172929 0.0394839372 1.873079e-02
+Cumulative Proportion  0.351090673 0.6021608515 0.7040190867 0.7858035547 0.8369935065 0.8783107994 0.9177947366 9.365255e-01
+                              Comp9       Comp10       Comp11       Comp12       Comp13       Comp14       Comp15       Comp16
+Eigenvalues            6.241838e-05 5.436809e-05 3.114643e-05 2.520263e-05 2.068071e-05 1.659812e-05 1.161044e-05 0.0000069073
+Proportion of Variance 1.648594e-02 1.435970e-02 8.226395e-03 6.656518e-03 5.462190e-03 4.383896e-03 3.066550e-03 0.0018243561
+Cumulative Proportion  9.530115e-01 9.673712e-01 9.755976e-01 9.822541e-01 9.877163e-01 9.921002e-01 9.951667e-01 0.9969910672
+                             Comp17       Comp18       Comp19       Comp20
+Eigenvalues            5.105306e-06 3.783976e-06 1.836277e-06 6.667362e-07
+Proportion of Variance 1.348413e-03 9.994236e-04 4.849976e-04 1.760983e-04
+Cumulative Proportion  9.983395e-01 9.993389e-01 9.998239e-01 1.000000e+00
+$PC.summary
+                             Comp1        Comp2        Comp3        Comp4        Comp5        Comp6        Comp7        Comp8
+Eigenvalues            0.001329285 0.0009505914 0.0003856514 0.0003096489 0.0001938132 0.0001564338 0.0001494924 7.091772e-05
+Proportion of Variance 0.351090673 0.2510701786 0.1018582352 0.0817844680 0.0511899518 0.0413172929 0.0394839372 1.873079e-02
+Cumulative Proportion  0.351090673 0.6021608515 0.7040190867 0.7858035547 0.8369935065 0.8783107994 0.9177947366 9.365255e-01
+                              Comp9       Comp10       Comp11       Comp12       Comp13       Comp14       Comp15       Comp16
+Eigenvalues            6.241838e-05 5.436809e-05 3.114643e-05 2.520263e-05 2.068071e-05 1.659812e-05 1.161044e-05 0.0000069073
+Proportion of Variance 1.648594e-02 1.435970e-02 8.226395e-03 6.656518e-03 5.462190e-03 4.383896e-03 3.066550e-03 0.0018243561
+Cumulative Proportion  9.530115e-01 9.673712e-01 9.755976e-01 9.822541e-01 9.877163e-01 9.921002e-01 9.951667e-01 0.9969910672
+                             Comp17       Comp18       Comp19       Comp20
+Eigenvalues            5.105306e-06 3.783976e-06 1.836277e-06 6.667362e-07
+Proportion of Variance 1.348413e-03 9.994236e-04 4.849976e-04 1.760983e-04
+Cumulative Proportion  9.983395e-01 9.993389e-01 9.998239e-01 1.000000e+00
+
+$Ancestor.summary
+NULL
+
+
+--- Landmark contribution to PC1 and PC2 (largest first; landmark numbers as in Table 1) ---
+
+PC 1 
+  LM7   LM6   LM8  LM11   LM9   LM3   LM5   LM4  LM10  LM12   LM1   LM2 
+0.801 0.387 0.254 0.217 0.191 0.157 0.126 0.095 0.068 0.059 0.049 0.034 
+
+PC 2 
+  LM6   LM1   LM9   LM7   LM2  LM10  LM11   LM3  LM12   LM8   LM5   LM4 
+0.594 0.374 0.357 0.328 0.298 0.244 0.195 0.185 0.162 0.142 0.062 0.018 
+
+--- Landmark displacement between regional mean shapes ---
+
+ Altai vs Saur-Tarbagatay 
+   LM6    LM7   LM11   LM10    LM5    LM3    LM9    LM1   LM12    LM8    LM2    LM4 
+0.0313 0.0289 0.0202 0.0174 0.0132 0.0128 0.0118 0.0108 0.0105 0.0095 0.0057 0.0054 
+
+ Northern_Tien-Shan vs Zhongaria 
+   LM7    LM9    LM2    LM1   LM10   LM11    LM6   LM12    LM4    LM8    LM5    LM3 
+0.0270 0.0179 0.0151 0.0142 0.0140 0.0138 0.0123 0.0079 0.0073 0.0062 0.0036 0.0022 

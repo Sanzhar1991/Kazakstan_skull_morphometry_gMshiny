@@ -1,0 +1,220 @@
+=========== VIEW: ventral ===========
+N specimens: 30 
+
+beringianus    collaris isabellinus 
+          2          11          17 
+
+female   male 
+     8     22 
+
+             Altai          Kamchatka Northern_Tien-Shan    Saur-Tarbagatay            Siberia          Zhongaria 
+                 6                  2                  6                  4                  1                 11 
+
+--- Outlier check (Tukey upper fence on distance from mean shape) ---
+Upper fence: 0.06950842 
+Flagged: DZH_1 
+
+--- ANOVA on log centroid size ---
+
+ subspecies 
+            Df Sum Sq Mean Sq F value Pr(>F)  
+gdf[[f]]     2 0.0766 0.03830   3.204 0.0564 .
+Residuals   27 0.3227 0.01195                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ sex 
+            Df Sum Sq Mean Sq F value Pr(>F)  
+gdf[[f]]     1 0.0611 0.06107   5.056 0.0326 *
+Residuals   28 0.3382 0.01208                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ region 
+            Df Sum Sq Mean Sq F value Pr(>F)  
+gdf[[f]]     5 0.1334 0.02669   2.409 0.0662 .
+Residuals   24 0.2659 0.01108                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+age classes in this sample:
+
+adult 
+   30 
+Only one age class present: age ANOVA skipped.
+
+--- Shape ~ subspecies + sex + region (Type I, no size) ---
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Analysis of Variance, using Residual Randomization
+Permutation procedure: Randomization of null model residuals 
+Number of permutations: 1001 
+Estimation method: Ordinary Least Squares 
+Sums of Squares and Cross-products: Type I 
+Effect sizes (Z) based on F distributions
+
+           Df       SS        MS     Rsq      F        Z  Pr(>F)  
+subspecies  2 0.003581 0.0017905 0.07163 1.0608  0.39954 0.32667  
+sex         1 0.003032 0.0030319 0.06064 1.7961  1.70007 0.03696 *
+region      3 0.004559 0.0015196 0.09119 0.9003 -0.12991 0.56444  
+Residuals  23 0.038824 0.0016880 0.77654                          
+Total      29 0.049996                                            
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Call: procD.lm(f1 = shape ~ subspecies + sex + region, iter = n_perm,      SS.type = "I", data = gdf, print.progress = FALSE)
+
+--- Shape ~ logCS + subspecies + sex + region (size first) ---
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 10
+Final X columns (rank): 8
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Analysis of Variance, using Residual Randomization
+Permutation procedure: Randomization of null model residuals 
+Number of permutations: 1001 
+Estimation method: Ordinary Least Squares 
+Sums of Squares and Cross-products: Type I 
+Effect sizes (Z) based on F distributions
+
+           Df       SS        MS     Rsq      F        Z  Pr(>F)  
+logCS       1 0.003172 0.0031720 0.06344 1.9367  1.88294 0.03297 *
+subspecies  2 0.002899 0.0014494 0.05798 0.8850 -0.19165 0.57942  
+sex         1 0.003037 0.0030368 0.06074 1.8542  1.71844 0.04695 *
+region      3 0.004856 0.0016188 0.09713 0.9884  0.14044 0.43556  
+Residuals  22 0.036032 0.0016378 0.72070                          
+Total      29 0.049996                                            
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Call: procD.lm(f1 = shape ~ logCS + subspecies + sex + region, iter = n_perm,      SS.type = "I", data = gdf, print.progress = FALSE)
+
+--- Sex pairwise (model 1) ---
+
+Pairwise comparisons
+
+Groups: female male 
+
+RRPP: 1001 permutations
+
+LS means:
+Vectors hidden (use show.vectors = TRUE to view)
+
+Pairwise distances between means, plus statistics
+                     d  UCL (95%)         Z    Pr > d
+female:male 0.02052388 0.03188472 -1.351362 0.9040959
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 8
+Final X columns (rank): 6
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+--- Model without Siberia (N = 29 ) ---
+
+Analysis of Variance, using Residual Randomization
+Permutation procedure: Randomization of null model residuals 
+Number of permutations: 1001 
+Estimation method: Ordinary Least Squares 
+Sums of Squares and Cross-products: Type I 
+Effect sizes (Z) based on F distributions
+
+           Df       SS        MS     Rsq      F        Z  Pr(>F)  
+subspecies  2 0.003511 0.0017556 0.07275 1.0400  0.31377 0.37962  
+sex         1 0.003032 0.0030319 0.06282 1.7961  1.64946 0.04795 *
+region      2 0.002894 0.0014469 0.05996 0.8572 -0.31495 0.62338  
+Residuals  23 0.038824 0.0016880 0.80446                          
+Total      28 0.048261                                            
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Call: procD.lm(f1 = shape ~ subspecies + sex + region, iter = n_perm,      SS.type = "I", data = gsub, print.progress = FALSE)
+
+--- Pairwise regions (Procrustes distance; last two columns: raw and Bonferroni p) ---
+                                            d  UCL (95%)           Z    Pr > d Bonferroni_p
+Altai:Kamchatka                    0.04005834 0.06092837 -0.82851398 0.7922078            1
+Altai:Northern_Tien-Shan           0.02287520 0.03363477 -0.87369016 0.8081918            1
+Altai:Saur-Tarbagatay              0.02477849 0.03272344  0.20964099 0.4185814            1
+Altai:Zhongaria                    0.02247723 0.03232772 -0.73374581 0.7532468            1
+Kamchatka:Northern_Tien-Shan       0.03769671 0.05971471 -1.05242996 0.8411588            1
+Kamchatka:Saur-Tarbagatay          0.03239713 0.06326052 -2.21913690 0.9900100            1
+Kamchatka:Zhongaria                0.03157925 0.05702457 -1.57011053 0.9390609            1
+Northern_Tien-Shan:Saur-Tarbagatay 0.02137122 0.03733482 -1.57878718 0.9390609            1
+Northern_Tien-Shan:Zhongaria       0.02073894 0.02777161  0.07804807 0.4895105            1
+Saur-Tarbagatay:Zhongaria          0.02135764 0.03521698 -1.36529507 0.9180819            1
+
+--- Morphological disparity by region ---
+
+Call:
+morphol.disparity(f1 = ms, groups = gsub$region, iter = n_perm_disp,      print.progress = FALSE) 
+
+
+
+Randomized Residual Permutation Procedure Used
+1000 Permutations
+
+Procrustes variances for defined groups
+             Altai          Kamchatka Northern_Tien-Shan    Saur-Tarbagatay          Zhongaria 
+      0.0015956594       0.0006831272       0.0011585798       0.0009791240       0.0015468766 
+
+
+Pairwise absolute differences between variances
+                          Altai    Kamchatka Northern_Tien-Shan Saur-Tarbagatay    Zhongaria
+Altai              0.0000000000 0.0009125322       0.0004370796    0.0006165354 0.0000487828
+Kamchatka          0.0009125322 0.0000000000       0.0004754526    0.0002959969 0.0008637494
+Northern_Tien-Shan 0.0004370796 0.0004754526       0.0000000000    0.0001794558 0.0003882968
+Saur-Tarbagatay    0.0006165354 0.0002959969       0.0001794558    0.0000000000 0.0005677526
+Zhongaria          0.0000487828 0.0008637494       0.0003882968    0.0005677526 0.0000000000
+
+
+P-Values
+                   Altai Kamchatka Northern_Tien-Shan Saur-Tarbagatay Zhongaria
+Altai              1.000     0.224              0.496           0.375     0.934
+Kamchatka          0.224     1.000              0.474           0.658     0.199
+Northern_Tien-Shan 0.496     0.474              1.000           0.765     0.519
+Saur-Tarbagatay    0.375     0.658              0.765           1.000     0.340
+Zhongaria          0.934     0.199              0.519           0.340     1.000
+
+
+
+Call:
+morphol.disparity(f1 = ms, groups = gsub$region, iter = n_perm_disp,      print.progress = FALSE) 
+
+
+
+Randomized Residual Permutation Procedure Used
+1000 Permutations
+
+Procrustes variances for defined groups
+             Altai          Kamchatka Northern_Tien-Shan    Saur-Tarbagatay          Zhongaria 
+      0.0015956594       0.0006831272       0.0011585798       0.0009791240       0.0015468766 
+
+
+Pairwise absolute differences between variances
+                          Altai    Kamchatka Northern_Tien-Shan Saur-Tarbagatay    Zhongaria
+Altai              0.0000000000 0.0009125322       0.0004370796    0.0006165354 0.0000487828
+Kamchatka          0.0009125322 0.0000000000       0.0004754526    0.0002959969 0.0008637494
+Northern_Tien-Shan 0.0004370796 0.0004754526       0.0000000000    0.0001794558 0.0003882968
+Saur-Tarbagatay    0.0006165354 0.0002959969       0.0001794558    0.0000000000 0.0005677526
+Zhongaria          0.0000487828 0.0008637494       0.0003882968    0.0005677526 0.0000000000
+
+
+P-Values
+                   Altai Kamchatka Northern_Tien-Shan Saur-Tarbagatay Zhongaria
+Altai              1.000     0.224              0.496           0.375     0.934
+Kamchatka          0.224     1.000              0.474           0.658     0.199
+Northern_Tien-Shan 0.496     0.474              1.000           0.765     0.519
+Saur-Tarbagatay    0.375     0.658              0.765           1.000     0.340
+Zhongaria          0.934     0.199              0.519           0.340     1.000
+
+
