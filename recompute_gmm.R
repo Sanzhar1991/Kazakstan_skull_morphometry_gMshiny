@@ -3,7 +3,7 @@
 # then Source (or run line by line). Output: results_dorsal.txt, results_lateral.txt, results_ventral.txt
 
 library(geomorph)
-
+set.seed(1)
 # ---------------- SETTINGS: EDIT THESE ----------------
 views <- list(
   dorsal  = "Dorsal_full_clean.tps",    # tps file with 12 landmarks
@@ -13,8 +13,8 @@ views <- list(
 covar_file <- "Bear_Dorsal_Skull_Ontogeny_Covariates_1.csv"  # the same covariate table loaded into gmShiny:
                                 # first column = specimen name, then Subspecies, Sex, General_Region
 spec_id    <- "ID"         # how specimens are named in the tps ("ID" = IMAGE= lines, "ID" = ID= lines)
-n_perm     <- 1000
-n_perm_disp <- 999
+n_perm     <- 9999
+n_perm_disp <- 9999
 small_region <- "Siberia"       # n = 1: kept in the main models, excluded from pairwise tests and disparity
 # ------------------------------------------------------
 
@@ -90,7 +90,7 @@ for (v in names(views)) {
 
   # --- shape models, Type I SS ---
   cat("\n--- Shape ~ subspecies + sex + region (Type I, no size) ---\n")
-  m1 <- procD.lm(shape ~ subspecies + sex + region, data = gdf, iter = n_perm, SS.type = "I", print.progress = FALSE)
+  m1 <- procD.lm(shape ~ subspecies + sex + region, data = gdf, iter = 999, SS.type = "I", print.progress = FALSE)
   print(summary(m1))
 
   cat("\n--- Shape ~ logCS + subspecies + sex + region (size first) ---\n")

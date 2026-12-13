@@ -1,0 +1,28 @@
+"view","analysis","R2_region","p_region","R2_sex","p_sex","R2_subsp","p_subsp"
+"dorsal","A: subspecies+sex+region (Type I, main)",0.209,0.005,0.03,0.394,0.081,0.153
+"dorsal","A: sex+subspecies+region (Type I)",0.209,0.005,0.033,0.338,0.078,0.173
+"dorsal","A: region+sex (Type I, no subspecies term)",0.275,0.006,0.044,0.152,NA,NA
+"dorsal","A: sex+region (Type I, no subspecies term)",0.286,0.004,0.033,0.338,NA,NA
+"dorsal","A: sex+region (Type II)",0.286,0.004,0.044,0.152,NA,NA
+"dorsal","A: sex+region (Type III)",0.286,0.004,0.044,0.152,NA,NA
+"dorsal","B: logCS x region interaction",0.075,0.908,NA,NA,NA,NA
+"dorsal","B: logCS x sex interaction",NA,NA,0.046,0.19,NA,NA
+"dorsal","C: leave-one-landmark-out (min R2 / max p)",0.196,0.008,NA,NA,NA,NA
+"lateral","A: subspecies+sex+region (Type I, main)",0.153,0.04,0.057,0.073,0.141,0.014
+"lateral","A: sex+subspecies+region (Type I)",0.153,0.04,0.103,0.006,0.096,0.087
+"lateral","A: region+sex (Type I, no subspecies term)",0.3,0.009,0.052,0.111,NA,NA
+"lateral","A: sex+region (Type I, no subspecies term)",0.249,0.041,0.103,0.006,NA,NA
+"lateral","A: sex+region (Type II)",0.249,0.041,0.052,0.111,NA,NA
+"lateral","A: sex+region (Type III)",0.249,0.041,0.052,0.111,NA,NA
+"lateral","B: logCS x region interaction",0.158,0.125,NA,NA,NA,NA
+"lateral","B: logCS x sex interaction",NA,NA,0.035,0.313,NA,NA
+"lateral","C: leave-one-landmark-out (min R2 / max p)",0.145,0.059,NA,NA,NA,NA
+"ventral","A: subspecies+sex+region (Type I, main)",0.091,0.553,0.061,0.041,0.072,0.329
+"ventral","A: sex+subspecies+region (Type I)",0.091,0.553,0.049,0.104,0.083,0.19
+"ventral","A: region+sex (Type I, no subspecies term)",0.168,0.41,0.056,0.091,NA,NA
+"ventral","A: sex+region (Type I, no subspecies term)",0.174,0.356,0.049,0.104,NA,NA
+"ventral","A: sex+region (Type II)",0.174,0.356,0.056,0.091,NA,NA
+"ventral","A: sex+region (Type III)",0.174,0.356,0.056,0.091,NA,NA
+"ventral","B: logCS x region interaction",0.102,0.819,NA,NA,NA,NA
+"ventral","B: logCS x sex interaction",NA,NA,0.023,0.707,NA,NA
+"ventral","C: leave-one-landmark-out (min R2 / max p)",0.088,0.615,NA,NA,NA,NA

@@ -1,0 +1,280 @@
+=========== VIEW: ventral ===========
+Specimen names read with specID = ID 
+
+--- A. Term order and SS type: shape models ---
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+ subspecies+sex+region (Type I, main) 
+           Df       SS        MS     Rsq      F        Z Pr(>F)  
+subspecies  2 0.003581 0.0017905 0.07163 1.0608  0.41188  0.329  
+sex         1 0.003032 0.0030319 0.06064 1.7961  1.71523  0.041 *
+region      3 0.004559 0.0015196 0.09119 0.9003 -0.09007  0.553  
+Residuals  23 0.038824 0.0016880 0.77654                         
+Total      29 0.049996                                           
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+ sex+subspecies+region (Type I) 
+           Df       SS        MS     Rsq      F        Z Pr(>F)
+sex         1 0.002471 0.0024712 0.04943 1.4640  1.20288  0.104
+subspecies  2 0.004142 0.0020709 0.08284 1.2268  0.82949  0.190
+region      3 0.004559 0.0015196 0.09119 0.9003 -0.09007  0.553
+Residuals  23 0.038824 0.0016880 0.77654                       
+Total      29 0.049996                                         
+
+ region+sex (Type I, no subspecies term) 
+          Df       SS        MS     Rsq      F       Z Pr(>F)  
+region     5 0.008390 0.0016779 0.16780 0.9940 0.21256  0.410  
+sex        1 0.002782 0.0027824 0.05565 1.6483 1.38740  0.091 .
+Residuals 23 0.038824 0.0016880 0.77654                        
+Total     29 0.049996                                          
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ sex+region (Type I, no subspecies term) 
+          Df       SS        MS     Rsq      F       Z Pr(>F)
+sex        1 0.002471 0.0024712 0.04943 1.4640 1.20288  0.104
+region     5 0.008701 0.0017401 0.17403 1.0309 0.36662  0.356
+Residuals 23 0.038824 0.0016880 0.77654                      
+Total     29 0.049996                                        
+
+ sex+region (Type II) 
+          Df       SS        MS     Rsq      F       Z Pr(>F)  
+sex        1 0.002782 0.0027824 0.05565 1.6483 1.38740  0.091 .
+region     5 0.008701 0.0017401 0.17403 1.0309 0.36662  0.356  
+Residuals 23 0.038824 0.0016880 0.77654                        
+Total     29 0.049996                                          
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ sex+region (Type III) 
+          Df       SS        MS     Rsq      F       Z Pr(>F)  
+sex        1 0.002782 0.0027824 0.05565 1.6483 1.38740  0.091 .
+region     5 0.008701 0.0017401 0.17403 1.0309 0.36662  0.356  
+Residuals 23 0.038824 0.0016880 0.77654                        
+Total     29 0.049996                                          
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+--- B. Homogeneity of allometric slopes ---
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 12
+Final X columns (rank): 11
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+ logCS * region 
+             Df       SS        MS     Rsq      F        Z Pr(>F)  
+logCS         1 0.003172 0.0031720 0.06344 1.7658  1.56918 0.0581 .
+region        5 0.007613 0.0015226 0.15227 0.8476 -0.52069 0.7047  
+logCS:region  4 0.005081 0.0012702 0.10163 0.7071 -0.92800 0.8187  
+Residuals    19 0.034130 0.0017963 0.68266                         
+Total        29 0.049996                                           
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ logCS * sex 
+          Df       SS        MS     Rsq      F        Z Pr(>F)  
+logCS      1 0.003172 0.0031720 0.06344 1.9016  1.88317 0.0313 *
+sex        1 0.002312 0.0023115 0.04623 1.3857  0.99498 0.1574  
+logCS:sex  1 0.001143 0.0011429 0.02286 0.6852 -0.55584 0.7069  
+Residuals 26 0.043369 0.0016681 0.86746                         
+Total     29 0.049996                                           
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+--- C. Leave-one-landmark-out (shape ~ subspecies + sex + region) ---
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+
+Warning: Because variables in the linear model are redundant,
+the linear model design has been truncated (via QR decomposition).
+Original X columns: 9
+Final X columns (rank): 7
+Check coefficients or degrees of freedom in ANOVA to see changes.
+
+ dropped_LM R2_region p_region R2_sex p_sex abs_r_PC1_with_full
+          1     0.089    0.573  0.061 0.043               1.000
+          2     0.089    0.569  0.060 0.049               1.000
+          3     0.090    0.573  0.059 0.055               0.999
+          4     0.090    0.563  0.061 0.046               1.000
+          5     0.092    0.537  0.061 0.038               1.000
+          6     0.093    0.505  0.061 0.039               1.000
+          7     0.094    0.458  0.068 0.019               0.932
+          8     0.092    0.509  0.062 0.040               1.000
+          9     0.091    0.555  0.064 0.026               0.944
+         10     0.088    0.615  0.065 0.022               0.983
+         11     0.089    0.585  0.059 0.054               0.997
+         12     0.093    0.536  0.057 0.066               0.997
+         13     0.091    0.544  0.060 0.047               0.999
+         14     0.091    0.551  0.062 0.044               1.000
+         15     0.091    0.518  0.067 0.029               0.985
+         16     0.092    0.520  0.061 0.045               1.000
+         17     0.089    0.585  0.060 0.047               0.999
+         18     0.100    0.418  0.055 0.087               0.959
+         19     0.091    0.584  0.051 0.121               0.998
+         20     0.090    0.560  0.060 0.046               0.996
+         21     0.091    0.552  0.061 0.044               0.999
+         22     0.092    0.526  0.060 0.049               1.000
+
+Range of region R2: 0.088 0.1  range of region p: 0.418 0.615 
